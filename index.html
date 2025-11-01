@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Building Your Professional Identity</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0d1117;
+            color: #c9d1d9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 1rem;
+        }
+        .pamphlet-container {
+            max-width: 900px;
+            background-color: #161b22;
+            padding: 2.5rem 2rem;
+            border-radius: 1.5rem;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+            border: 1px solid #30363d;
+        }
+        /* Animation for fade-in and slide-up */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .pamphlet-container {
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #6b46c1, #a78bfa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 700;
+        }
+        .icon-star {
+            color: #a78bfa;
+            vertical-align: middle;
+            margin-right: 0.5rem;
+        }
+        .section-divider {
+            height: 1px;
+            background: linear-gradient(90deg, #30363d, #444c56, #30363d);
+            margin: 2rem 0;
+        }
+        /* Modal styles */
+        .modal-backdrop {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.7);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 50;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.3s ease, visibility 0.3s ease;
+        }
+        .modal-backdrop.active {
+            opacity: 1;
+            visibility: visible;
+        }
+        .modal-content {
+            background-color: #161b22;
+            padding: 2rem;
+            border-radius: 1rem;
+            border: 1px solid #30363d;
+            width: 90%;
+            max-width: 500px;
+            transform: scale(0.9);
+            transition: transform 0.3s ease;
+        }
+        .modal-backdrop.active .modal-content {
+            transform: scale(1);
+        }
+        .form-input {
+            background-color: #0d1117;
+            border: 1px solid #30363d;
+            color: #c9d1d9;
+            border-radius: 0.5rem;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <div class="pamphlet-container">
+
+        <!-- Header Section -->
+        <header class="text-center mb-8">
+            <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight mb-2 gradient-text">
+                <span class="icon-star">🎓</span> Exclusive Career Guidance Live Session for Juniors <span class="icon-star">✨</span>
+            </h1>
+            <p class="text-xl sm:text-2xl font-bold text-gray-200">
+                Building Your Online Professional Identity – From LinkedIn to Beyond
+            </p>
+        </header>
+
+        <!-- Session Details Section -->
+        <div class="flex flex-col sm:flex-row justify-around items-center text-center sm:text-left mb-8 space-y-4 sm:space-y-0">
+            <div class="p-4 bg-gray-800/50 rounded-lg w-full mx-2 border border-gray-700">
+                <h3 class="text-lg font-semibold text-gray-400">📅 Date</h3>
+                <p class="text-xl font-bold text-white">[2-10-2025]</p>
+            </div>
+            <div class="p-4 bg-gray-800/50 rounded-lg w-full mx-2 border border-gray-700">
+                <h3 class="text-lg font-semibold text-gray-400">🕒 Time</h3>
+                <p class="text-xl font-bold text-white">[8:30 PM To 10:00 PM]</p>
+            </div>
+            <div class="p-4 bg-gray-800/50 rounded-lg w-full mx-2 border border-gray-700">
+                <h3 class="text-lg font-semibold text-gray-400">📍 Platform</h3>
+                <p class="text-xl font-bold text-white">[YouTube Live]</p>
+            </div>
+        </div>
+
+        <div class="section-divider"></div>
+
+        <!-- What You Will Learn Section -->
+        <main class="mb-8">
+            <h2 class="text-2xl sm:text-3xl font-bold mb-4 gradient-text">🚀 What You Will Learn:</h2>
+            <ul class="space-y-3 text-lg text-gray-300 list-disc list-inside">
+                <li><span class="font-bold text-purple-300">✅</span> Step-by-step guide to create a strong LinkedIn profile</li>
+                <li><span class="font-bold text-purple-300">✅</span> Step-by-step guide to create a strong Resume According to job profile</li>
+                <li><span class="font-bold text-purple-300">✅</span> Where else to create accounts (GitHub, LeetCode, Behance, Kaggle, etc.)</li>
+                <li><span class="font-bold text-purple-300">✅</span> How to stay active & use these platforms effectively</li>
+                <li><span class="font-bold text-purple-300">✅</span> Benefits of networking & personal branding</li>
+                <li><span class="font-bold text-purple-300">✅</span> Smart tips to showcase projects, skills & achievements</li>
+                <li><span class="font-bold text-purple-300">✅</span> How these platforms help in internships, placements & freelancing</li>
+                <li><span class="font-bold text-purple-300">✅</span> Open Doubt Solving Session – ask anything career-related!</li>
+            </ul>
+        </main>
+
+        <div class="section-divider"></div>
+
+        <!-- Speaker Section -->
+        <section class="text-center mb-8">
+            <h2 class="text-2xl sm:text-3xl font-bold mb-4 gradient-text">👨‍🏫 Speaker:</h2>
+            <div class="bg-gray-800/50 p-6 rounded-xl border border-gray-700">
+                <h3 class="text-xl font-bold text-white">Harsh Shrivastava</h3>
+                <p class="text-md text-gray-400 mt-2">
+                    (BCA 3rd Year | Software Developer (Full Stack) | Tech Content Creator | Active on GitHub, LinkedIn & LeetCode)
+                </p>
+            </div>
+        </section>
+
+        <!-- Closing Message -->
+        <footer class="text-center">
+            <p class="text-lg sm:text-xl font-semibold mb-4 text-purple-300">
+                💡 Don’t miss this opportunity to kickstart your professional journey early!
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-4">
+                <a id="joinSessionBtn" href="https://www.youtube.com/@Tech_withharsh20/streams" target="_blank" class="hidden px-8 py-3 bg-purple-600 text-white font-bold rounded-full shadow-lg transition-transform transform hover:scale-105 hover:bg-purple-700">
+                    Join the Live Session!
+                </a>
+                <button id="registerBtn" class="inline-block px-8 py-3 bg-gray-700 text-white font-bold rounded-full shadow-lg transition-transform transform hover:scale-105 hover:bg-gray-600">
+                    Register Now
+                </button>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- Registration Modal -->
+    <div id="registrationModal" class="modal-backdrop">
+        <div class="modal-content">
+            <h2 class="text-2xl font-bold mb-4 gradient-text text-center">Register for the Session</h2>
+            <!-- IMPORTANT: Replace "YOUR_FORM_ID" with your actual Formspree form ID -->
+            <form id="registrationForm" action="https://formspree.io/f/xpwookvo" method="POST" class="space-y-4">
+                <div>
+                    <label for="fullName" class="block text-sm font-medium text-gray-300 mb-1">Full Name</label>
+                    <input type="text" id="fullName" name="fullName" required class="w-full p-2 form-input focus:ring-purple-500 focus:border-purple-500">
+                </div>
+                <div>
+                    <label for="email" class="block text-sm font-medium text-gray-300 mb-1">Email Address</label>
+                    <input type="email" id="email" name="_replyto" required class="w-full p-2 form-input focus:ring-purple-500 focus:border-purple-500" placeholder="you@example.com">
+                </div>
+                <div>
+                    <label for="course" class="block text-sm font-medium text-gray-300 mb-1">Course (e.g., BCA, B.Tech)</label>
+                    <input type="text" id="course" name="course" required class="w-full p-2 form-input focus:ring-purple-500 focus:border-purple-500">
+                </div>
+                <div>
+                    <label for="year" class="block text-sm font-medium text-gray-300 mb-1">Year (e.g., 1st, 2nd)</label>
+                    <input type="text" id="year" name="year" required class="w-full p-2 form-input focus:ring-purple-500 focus:border-purple-500">
+                </div>
+                <div>
+                    <label for="college" class="block text-sm font-medium text-gray-300 mb-1">College Name</label>
+                    <input type="text" id="college" name="college" required class="w-full p-2 form-input focus:ring-purple-500 focus:border-purple-500">
+                </div>
+                <div>
+                    <label for="interest" class="block text-sm font-medium text-gray-300 mb-1">Interested In</label>
+                    <select id="interest" name="interest" required class="w-full p-2 form-input focus:ring-purple-500 focus:border-purple-500">
+                        <option value="Web Development">Software Developer</option>
+                          <option value="Web Development">Full Stack Developer</option>
+                          <option value="DevOps">DevOps</option>
+                        <option value="Cyber Security">Cyber Security</option>
+                        <option value="App Development">App Development</option>
+                        <option value="Data Analyst">Data Analyst</option>
+                    </select>
+                </div>
+                <div class="flex justify-end space-x-4 pt-4">
+                    <button type="button" id="closeModalBtn" class="px-6 py-2 bg-gray-600 text-white font-semibold rounded-lg hover:bg-gray-500">Close</button>
+                    <button type="submit" id="submitBtn" class="px-6 py-2 bg-purple-600 text-white font-semibold rounded-lg hover:bg-purple-700">Submit</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        const registerBtn = document.getElementById('registerBtn');
+        const closeModalBtn = document.getElementById('closeModalBtn');
+        const modal = document.getElementById('registrationModal');
+        const registrationForm = document.getElementById('registrationForm');
+        const joinSessionBtn = document.getElementById('joinSessionBtn');
+        const submitBtn = document.getElementById('submitBtn');
+
+        registerBtn.addEventListener('click', () => modal.classList.add('active'));
+        closeModalBtn.addEventListener('click', () => modal.classList.remove('active'));
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                modal.classList.remove('active');
+            }
+        });
+
+        registrationForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const formData = new FormData(this);
+            const originalSubmitText = submitBtn.textContent;
+            submitBtn.textContent = 'Submitting...';
+            submitBtn.disabled = true;
+
+            fetch(this.action, {
+                method: 'POST',
+                body: formData,
+                headers: {
+                    'Accept': 'application/json'
+                }
+            }).then(response => {
+                if (response.ok) {
+                    // Success!
+                    modal.classList.remove('active'); // Close the modal
+                    registerBtn.classList.add('hidden'); // Hide Register button
+                    joinSessionBtn.classList.remove('hidden'); // Show Join Session button
+                    alert('Registration successful! You can now join the session.');
+                } else {
+                    // Error
+                    alert('Oops! There was a problem with your submission. Please try again.');
+                    submitBtn.textContent = originalSubmitText;
+                    submitBtn.disabled = false;
+                }
+            }).catch(error => {
+                alert('Oops! There was a network error. Please try again.');
+            });
+        });
+    </script>
+
+</body>
+</html>
